@@ -13,7 +13,7 @@
 
 <br/>
 
-### [⬇️ تحميل رفيق 4ème v9.1 Pro (Android APK • 6.8 MB)](https://github.com/idbaliams/French-Teacher/releases/download/v9.1/rafiq-4eme-v9.1-pro-native.apk)
+### [⬇️ تحميل رفيق 4ème v9.1 Pro (Android APK • 6.8 MB)](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v9.1-pro-native.apk)
 <sub><a href="https://github.com/idbaliams/French-Teacher/releases/tag/v9.1">عرض صفحة الإصدار الكاملة (Release Notes)</a></sub>
 
 </div>
