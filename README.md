@@ -2,25 +2,25 @@
 
 <img src="assets/icon.png" alt="رفيق 4ème" width="140" style="border-radius: 32px;" />
 
-# رفيق 4ème — Rafiq 4ème (v10.0 Ultimate Native)
+# رفيق 4ème — Rafiq 4ème (v10.1 Ultimate Native)
 
 **رفيقك الذكي والأصلي 100% للدراسة اليومية على منهاج CNED صف 4ème (بـ Kotlin + Jetpack Compose + SQLite WAL وبدون أي WebView)**
 
-[![Release](https://img.shields.io/badge/Release-v10.0%20Ultimate-2563EB?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v10.1%20Ultimate-2563EB?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20Native-10B981?style=for-the-badge)](#التحميل-والتثبيت)
 [![Zero WebView](https://img.shields.io/badge/Zero%20WebView-100%25%20Kotlin%20Compose-7C3AED?style=for-the-badge)](#المميزات-الرئيسية)
 
 ### ⬇️ تحميل التطبيق مباشرةً (Android APK — 6.9 MB)
 
-[**📥 تنزيل رفيق 4ème v10.0 Ultimate Native (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v10.0-ultimate-native.apk)
+[**📥 تنزيل رفيق 4ème v10.1 Ultimate Native (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v10.1-ultimate-native.apk)
 
-*(الترقية من v9.1 إلى v10.0 تحفظ تلقائياً كل بياناتك، كتبك، نقاط XP، وسجل دراستك بدون أي فقدان!)*
+*(الترقية من v9.1 إلى v10.1 تحفظ تلقائياً كل بياناتك، كتبك، نقاط XP، وسجل دراستك بدون أي فقدان!)*
 
 </div>
 
 ---
 
-## 🆕 أبرز قفزات الإصدار v10.0 Ultimate Native
+## 🆕 أبرز قفزات الإصدار v10.1 Ultimate Native
 
 | الميزة الجديدة | الفائدة اليومية |
 | :--- | :--- |
@@ -49,7 +49,7 @@
 ## 📲 التحميل والتثبيت
 
 1. حمّل ملف الـ APK من الرابط أعلاه:
-   `rafiq-4eme-v10.0-ultimate-native.apk`
+   `rafiq-4eme-v10.1-ultimate-native.apk`
 2. افتح الملف على هاتفك الأندرويد ووافق على **التثبيت من هذا المصدر** (أو اختر «تحديث» إذا كانت لديك نسخة سابقة).
 3. في تبويب **⚙️ إعداداتي**، الصق مفتاح **Gemini API** الخاص بك واضغط **🔌 اختبار المفتاح**.
 4. في تبويب **📚 كتبي**، اختر الطريقة الأسهل لك لإدخال مجلد `4eme`:
