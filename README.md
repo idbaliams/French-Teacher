@@ -14,6 +14,7 @@
 
 | المنصة | الملف | الحجم | رابط التحميل |
 | :--- | :--- | :--- | :--- |
+| **⭐ Windows 11 (آمن لـ Smart App Control)** | `rafiq-4eme-v12.1-win11-safe.zip` (التطبيق + `.ico`) | **165 KB** | [**📥 تحميل حزمة ويندوز 11 الآمنة (.zip)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v12.1-win11-safe.zip) |
 | **🪟 Windows 11 (64-bit)** | `rafiq-4eme-v12.1-windows11-x64.exe` | **7.4 MB** | [**📥 تحميل نسخة ويندوز 11 (.exe)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v12.1-windows11-x64.exe) |
 | **🎨 ملف الأيقونة (Windows)** | `rafiq-4eme.ico` (7 دقات حتى 256×256) | **144 KB** | [**📥 تحميل ملف الأيقونة (.ico)**](https://github.com/idbaliams/French-Teacher/raw/main/assets/rafiq-4eme.ico) |
 | **📱 Android (Kotlin Native)** | `rafiq-4eme-v12.0-guardian-native.apk` | **1.7 MB (R8)** | [**📥 تحميل نسخة أندرويد (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v12.0-guardian-native.apk) |
