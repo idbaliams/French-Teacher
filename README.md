@@ -7,7 +7,7 @@
 **رفيقك الذكي والأصلي 100% للدراسة اليومية على منهاج CNED صف 4ème — لهواتف Android (`.apk` بدون WebView) وأجهزة Windows 11 (مثبّت أصلي + تطبيق مستقل)**  
 *Created by Ali Aidibi*
 
-[![Release v13.0](https://img.shields.io/badge/Release-v13.0%20Latest-10B981?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
+[![Release v13.0](https://img.shields.io/badge/Release-v13.1%20Latest-10B981?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
 [![Android APK](https://img.shields.io/badge/Android%20APK-1.7%20MB%20(R8)-2563EB?style=for-the-badge)](#روابط-التحميل-المباشر)
 [![Windows 11 Setup](https://img.shields.io/badge/Windows%2011%20Setup-9.9%20MB%20Native-0EA5E9?style=for-the-badge)](#روابط-التحميل-المباشر)
 
@@ -15,7 +15,7 @@
 
 | المنصة | الملف | الحجم | رابط التحميل |
 | :--- | :--- | :--- | :--- |
-| **📱 Android (Kotlin Native — Zero WebView)** | `rafiq-4eme-v13.0-native.apk` | **1.7 MB (R8)** | [**📥 تحميل نسخة الأندرويد v13.0 (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v13.0-native.apk) |
+| **📱 Android (Kotlin Native — Zero WebView)** | `rafiq-4eme-v13.1-native.apk` | **1.7 MB (R8)** | [**📥 تحميل نسخة الأندرويد v13.1 (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v13.1-native.apk) |
 | **🪟 Windows 11 (مثبّت Liquid Glass أصلي + تطبيق مستقل)** | `Rafiq4eme-Setup-v13.0-x64.exe` | **9.9 MB** | [**📥 تحميل مثبّت ويندوز 11 v13.0 (.exe)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/Rafiq4eme-Setup-v13.0-x64.exe) |
 | **🎨 ملف الأيقونة (Windows .ico)** | `rafiq-4eme.ico` (7 دقات حتى 256×256) | **144 KB** | [**📥 تحميل ملف الأيقونة (.ico)**](https://github.com/idbaliams/French-Teacher/raw/main/assets/rafiq-4eme.ico) |
 | **⭐ Windows 11 (بديل آمن لـ Smart App Control)** | `rafiq-4eme-v12.1-win11-safe.zip` | **229 KB** | [**📥 تحميل الحزمة الآمنة (.zip)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v12.1-win11-safe.zip) |
