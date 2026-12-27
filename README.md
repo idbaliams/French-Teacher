@@ -2,20 +2,20 @@
 
 <img src="assets/icon.png" alt="رفيق 4ème" width="140" style="border-radius: 32px;" />
 
-# رفيق 4ème — Rafiq 4ème (v13.4 Guardian & Ask Doubt Tutor Edition 🙋‍♂️🛡️)
+# رفيق 4ème — Rafiq 4ème (v13.5 Guardian & PDF Library Edition 📄🛡️)
 
 **رفيقك الذكي والأصلي 100% للدراسة اليومية على منهاج CNED صف 4ème — لهواتف Android (`.apk` بدون WebView) وأجهزة Windows 11 (مثبّت أصلي + تطبيق مستقل)**  
 *Created by Ali Aidibi*
 
-[![Release v13.4](https://img.shields.io/badge/Release-v13.4%20Latest-10B981?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
+[![Release v13.5](https://img.shields.io/badge/Release-v13.5%20Latest-10B981?style=for-the-badge)](https://github.com/idbaliams/French-Teacher/releases/latest)
 [![Android APK](https://img.shields.io/badge/Android%20APK-1.7%20MB%20(R8)-2563EB?style=for-the-badge)](#روابط-التحميل-المباشر)
 [![Windows 11 Setup](https://img.shields.io/badge/Windows%2011%20Setup-9.9%20MB%20Native-0EA5E9?style=for-the-badge)](#روابط-التحميل-المباشر)
 
-### ⬇️ روابط التحميل المباشر (v13.4)
+### ⬇️ روابط التحميل المباشر (v13.5)
 
 | المنصة | الملف | الحجم | رابط التحميل |
 | :--- | :--- | :--- | :--- |
-| **📱 Android (Kotlin Native — Zero WebView)** | `rafiq-4eme-v13.4-native.apk` | **1.7 MB (R8)** | [**📥 تحميل نسخة الأندرويد v13.4 (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v13.4-native.apk) |
+| **📱 Android (Kotlin Native — Zero WebView)** | `rafiq-4eme-v13.5-native.apk` | **1.7 MB (R8)** | [**📥 تحميل نسخة الأندرويد v13.5 (.apk)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v13.5-native.apk) |
 | **🪟 Windows 11 (مثبّت Liquid Glass أصلي + تطبيق مستقل)** | `Rafiq4eme-Setup-v13.0-x64.exe` | **9.9 MB** | [**📥 تحميل مثبّت ويندوز 11 v13.0 (.exe)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/Rafiq4eme-Setup-v13.0-x64.exe) |
 | **🎨 ملف الأيقونة (Windows .ico)** | `rafiq-4eme.ico` (7 دقات حتى 256×256) | **144 KB** | [**📥 تحميل ملف الأيقونة (.ico)**](https://github.com/idbaliams/French-Teacher/raw/main/assets/rafiq-4eme.ico) |
 | **⭐ Windows 11 (بديل آمن لـ Smart App Control)** | `rafiq-4eme-v12.1-win11-safe.zip` | **229 KB** | [**📥 تحميل الحزمة الآمنة (.zip)**](https://github.com/idbaliams/French-Teacher/raw/main/releases/rafiq-4eme-v12.1-win11-safe.zip) |
@@ -24,7 +24,11 @@
 
 ---
 
-## ✨ أبرز ما هو جديد في v13.4
+## ✨ أبرز ما هو جديد في v13.5
+
+- **📄 تبويب «عرض الكتب كـ PDF» المنظّم (مادة ← وحدات ← فتح PDF مباشر):**
+  - تبويب مستقل بالشريط السفلي (`📄 كتب PDF`) وبزر سريع بأعلى «كتبي» يرتّب تلقائياً كل كتب الـ PDF حسب **المادة** ثم **الوحدات والفصول** (`Unité / Séquence / Chapitre` أو المجلدات الفرعية) بترتيب رقمي صحيح.
+  - ضغطة واحدة على أي كتاب تفتحه فوراً **كـ PDF كامل الشاشة** من آخر صفحة وصلت لها مع شريط «متابعة القراءة السريعة» والبحث الفوري!
 
 - **🙋‍♂️ قسم «اسألني (سؤال مش فاهمو؟)» المنظّم + رؤية صورة الصفحة بـ Gemini:**
   - حدّد بدقة: **المادة + الكتاب من مكتبتك (اختياري) + الوحدة/الفصل + رقم الصفحة + اسم الدرس + السؤال والشي اللي مش فاهمو**.
